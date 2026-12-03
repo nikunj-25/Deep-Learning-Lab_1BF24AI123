@@ -3,3 +3,5 @@ torchvision
 numpy
 matplotlib
 ipykernel
+datasets
+huggingface_hub
