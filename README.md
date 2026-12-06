@@ -6,6 +6,7 @@ Continuous Evaluation programs.
 | [Program 1](Program1_Optimization_Regularization) | GD variants, optimizers, LR schedules, regularization, early stopping, residual MLP on Fashion-MNIST |
 | [Program 2](Program2_HuggingFace_CNN) | Hugging Face Hub & model cards, NumPy convolution/pooling, kernel/stride/padding, CNN on CIFAR-10 |
 | [Program 3](Program3_ResNet_Transfer_GradCAM) | Plain vs residual CNN, BatchNorm, augmentation, transfer learning (MobileNetV3), feature maps, Grad-CAM |
+| [Program 4](Program4_TextCNN_AGNews) | Multi-kernel 1D CNN vs mean-embedding baseline on AG News, character–word fusion extension with ablation |
 
 ## Setup
 ```bash
